@@ -35,7 +35,7 @@ pydantic_core==2.33.2
 Pygments==2.19.1
 pymongo==4.13.2
 python-dotenv==1.1.0
-python-multipart==0.0.20
+python-multipart==0.0.27
 PyYAML==6.0.2
 rich==14.0.0
 rich-toolkit==0.14.7
