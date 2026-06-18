@@ -15,7 +15,7 @@ require (
 	github.com/sashabaranov/go-openai v1.36.1
 	github.com/urfave/cli/v2 v2.27.5
 	github.com/zksync-sdk/zksync2-go v1.0.0
-	go.mongodb.org/mongo-driver v1.17.1
+	go.mongodb.org/mongo-driver v1.17.7
 	go.uber.org/zap v1.27.0
 	gopkg.in/DataDog/dd-trace-go.v1 v1.70.1
 	gorm.io/driver/mysql v1.5.7
