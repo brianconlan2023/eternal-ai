@@ -11,7 +11,7 @@ langchain_community==0.3.14
 langchain==0.3.14
 langgraph==0.2.69
 colorama==0.4.6 
-json-repair==0.35.0
+json-repair==0.60.1
 pytest==8.3.4
 pydantic==2.10.6
 pytest-asyncio==0.25.3
