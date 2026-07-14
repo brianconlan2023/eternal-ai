@@ -20,7 +20,7 @@ httpx-sse==0.4.0
 idna==3.10
 Jinja2==3.1.6
 jiter==0.10.0
-json_repair==0.46.2
+json_repair==0.60.1
 lite-logging-client==1.0.3
 markdown-it-py==3.0.0
 MarkupSafe==3.0.2
