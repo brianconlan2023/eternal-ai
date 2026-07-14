@@ -20,7 +20,7 @@
     "ethers": "5.7.2",
     "express": "^4.21.2",
     "helmet": "^7.1.0",
-    "morgan": "^1.10.0",
+    "morgan": "^1.11.0",
     "winston": "^3.11.0"
   },
   "devDependencies": {
