@@ -24,7 +24,7 @@ json_repair==0.46.2
 lite-logging-client==1.0.3
 markdown-it-py==3.0.0
 MarkupSafe==3.0.2
-mcp==1.9.4
+mcp==1.28.1
 mdurl==0.1.2
 openai==1.87.0
 openapi-pydantic==0.5.1
