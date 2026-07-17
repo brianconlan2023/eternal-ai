@@ -7,5 +7,5 @@ schedule
 redis
 httpx
 aiofiles
-json_repair==0.36.1
+json_repair==0.60.1
 requests # TODO: remove this
